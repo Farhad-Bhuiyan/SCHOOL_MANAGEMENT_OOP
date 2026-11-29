@@ -1,0 +1,2 @@
+
+karim = Student("Karim", nine)

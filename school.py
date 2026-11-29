@@ -93,5 +93,4 @@ class School:
                 for k,i in student.marks.items():
                     print(student.name,k,i,student.subject_grade[k])
                 print(student.final_grade())
-                
         return ''

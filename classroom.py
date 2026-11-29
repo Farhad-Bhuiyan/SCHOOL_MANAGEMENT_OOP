@@ -10,7 +10,7 @@ class ClassRoom:
         self.students.append(student)
         
     def add_subject(self,subject):
-        self.students.append(subject)
+        self.subjects.append(subject)
         
     def take_semester_final_exam(self):
         for subject in self.subjects:
